@@ -1,0 +1,5 @@
+{
+  "name": "English Exam Generator for 6th Grade",
+  "description": "A web application that generates and displays a realistic English entrance exam for 6th graders, allowing users to take the test and check their answers.",
+  "requestFramePermissions": []
+}
